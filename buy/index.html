@@ -50,7 +50,7 @@
             <button type="button" class="btn btn--primary" id="retry-load">Try again</button>
         </section>
 
-        <!-- Opened without a valid ?install= (and not a Paddle recovery link). -->
+        <!-- Opened without a valid ?fp= (and not a Paddle recovery link). -->
         <section id="state-no-install" class="hidden">
             <h1>Open this page from the app</h1>
             <p>Open this page from the File Converter Pro app (⋯ menu → Upgrade to Pro) so your purchase is linked to your PC.</p>
@@ -90,8 +90,9 @@
         (function () {
             var params = new URLSearchParams(window.location.search);
             var sandbox = params.get("sandbox") === "1";
-            var installId = (params.get("install") || "").trim().toLowerCase();
-            var hasInstall = /^[0-9a-f]{32}$/.test(installId);
+            // ?fp= is this PC's fingerprint (64 hex, SHA-256 of the Windows MachineGuid), set by the app.
+            var installId = (params.get("fp") || "").trim().toLowerCase();
+            var hasInstall = /^[0-9a-f]{64}$/.test(installId);
             var emailParam = (params.get("email") || "").trim();
             var email = /^[^\s@]{1,64}@[^\s@]{1,255}\.[^\s@]{2,}$/.test(emailParam) ? emailParam : "";
             var discount = params.get("discount") || "";
@@ -115,8 +116,8 @@
                 document.getElementById("status-text").textContent = text;
             }
 
-            // Paddle e-mails about abandoned checkouts link here with ?_ptxn=txn_… and no install id.
-            // The original transaction already carries custom_data.install_id, so it may be reopened.
+            // Paddle e-mails about abandoned checkouts link here with ?_ptxn=txn_… and no fingerprint.
+            // The original transaction already carries custom_data.fc_fp, so it may be reopened.
             if (!isRecovery && !hasInstall) {
                 show("state-no-install");
                 return;
@@ -145,7 +146,9 @@
                 }
                 var options = {
                     items: [{ priceId: priceId, quantity: 1 }],
-                    customData: { install_id: installId },
+                    // The Paddle account is shared with LiveSubtitles: its backend owns custom_data.fp,
+                    // so this product uses "app" + "fc_fp" and never "fp".
+                    customData: { app: "file-converter-pro", fc_fp: installId, platform: "windows" },
                     settings: settings
                 };
                 if (email) options.customer = { email: email };
