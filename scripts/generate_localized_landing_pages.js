@@ -1,6 +1,11 @@
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
+const cfg = require("./site_config");
+const { pricingHtml, softwareSchema, faqSchema } = require("./landing_sections");
+
+const argMode = (process.argv.find((a) => a.startsWith("--pricing=")) || "").split("=")[1];
+const PRICING_MODE = argMode || cfg.PRICING_MODE;
 
 const ROOT = process.cwd();
 const DOMAIN = "https://fileconverter.store";
@@ -81,6 +86,24 @@ function setCanonical(html, canonicalUrl) {
     /<link\s+rel="canonical"\s+href="[^"]*">/i,
     `<link rel="canonical" href="${canonicalUrl}">`
   );
+}
+
+function replaceBlock(html, name, content) {
+  const open = `<!-- ${name} -->`;
+  const close = `<!-- /${name} -->`;
+  const start = html.indexOf(open);
+  if (start < 0) throw new Error(`Marker ${open} not found in template`);
+  const end = html.indexOf(close, start);
+  const tail = end < 0 ? html.slice(start + open.length) : html.slice(end + close.length);
+  return html.slice(0, start) + open + "\n    " + content + "\n    " + close + tail;
+}
+
+// Mode-dependent sections: pricing markup + SoftwareApplication/FAQPage JSON-LD (localized).
+function applyGeneratedSections(html, t, langCode) {
+  let out = html.replace(/<!-- PRICING:START -->[\s\S]*?<!-- PRICING:END -->/, pricingHtml(PRICING_MODE, t));
+  out = replaceBlock(out, "SCHEMA:SOFTWARE", softwareSchema(PRICING_MODE, t, langCode));
+  out = replaceBlock(out, "SCHEMA:FAQ", faqSchema(out, t));
+  return out;
 }
 
 function setSchemaDescription(html, description) {
@@ -199,8 +222,8 @@ function buildLocalizedHtml(template, translations, langCode) {
     stripHtml(getNested(t, "hero.subtitle")) ||
     "Convert files locally on Windows with full privacy.";
 
-  const title = `${heroTitle} - File Converter Pro`;
-  const description = heroSubtitle;
+  const title = stripHtml(getNested(t, "meta.title")) || `${heroTitle} - File Converter Pro`;
+  const description = stripHtml(getNested(t, "meta.description")) || heroSubtitle;
   const keywords =
     "file converter, pdf converter, image converter, video converter, audio converter, windows converter, offline converter";
   const canonicalUrl = `${DOMAIN}/${langCode}/`;
@@ -223,9 +246,7 @@ function buildLocalizedHtml(template, translations, langCode) {
   html = setMetaProperty(html, "twitter:image", `${DOMAIN}/assets/images/og-image.png`);
   html = setCanonical(html, canonicalUrl);
   html = upsertHreflang(html, canonicalUrl);
-  html = setSchemaDescription(html, description);
-  html = setSchemaInLanguage(html, locale);
-  html = html.replace(/"screenshot":\s*"assets\/images\/screenshot\.png"/, `"screenshot": "${DOMAIN}/assets/images/screenshot.png"`);
+  html = applyGeneratedSections(html, t, langCode);
   html = setLanguageOptionLabels(html);
   html = setCurrentLangBadge(html, langCode);
   html = applyStaticTranslations(html, t);
@@ -237,12 +258,15 @@ function buildLocalizedHtml(template, translations, langCode) {
 
 function buildRootHtml(template, translations) {
   const t = translations["en-US"];
+  // The root page is the x-default twin of /en/: same content, its own title and description.
+  const ROOT_TITLE = "File Converter Pro: Offline File Converter for Windows 10 & 11";
+  const ROOT_DESCRIPTION = "File Converter Pro converts 40+ formats on your Windows PC: images, PDF, Word, Excel, video and audio. 300+ conversions; your files are never uploaded.";
   const heroTitle = stripHtml(getNested(t, "hero.title")) || "Offline File Converter";
   const heroSubtitle =
     stripHtml(getNested(t, "hero.subtitle")) ||
     "Convert files locally on Windows with full privacy.";
-  const title = `${heroTitle} - File Converter Pro`;
-  const description = heroSubtitle;
+  const title = ROOT_TITLE;
+  const description = ROOT_DESCRIPTION;
   const keywords =
     "file converter, pdf converter, image converter, video converter, audio converter, windows converter, offline converter";
   const canonicalUrl = `${DOMAIN}/`;
@@ -264,9 +288,7 @@ function buildRootHtml(template, translations) {
   html = setMetaProperty(html, "twitter:image", `${DOMAIN}/assets/images/og-image.png`);
   html = setCanonical(html, canonicalUrl);
   html = upsertHreflang(html, canonicalUrl);
-  html = setSchemaDescription(html, description);
-  html = setSchemaInLanguage(html, "en-US");
-  html = html.replace(/"screenshot":\s*"assets\/images\/screenshot\.png"/, `"screenshot": "${DOMAIN}/assets/images/screenshot.png"`);
+  html = applyGeneratedSections(html, t, "en");
   html = setLanguageOptionLabels(html);
   html = setCurrentLangBadge(html, "en");
   html = applyStaticTranslations(html, t);
@@ -291,7 +313,7 @@ function main() {
 
   const rootHtml = buildRootHtml(template, translations);
   writeUtf8(TEMPLATE_PATH, rootHtml);
-  console.log("Updated root landing: index.html");
+  console.log(`Updated root landing: index.html (pricing mode: ${PRICING_MODE})`);
 
   for (const langCode of Object.keys(LANG_TO_LOCALE)) {
     const localized = buildLocalizedHtml(rootHtml, translations, langCode);

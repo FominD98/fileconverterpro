@@ -152,19 +152,34 @@ if (Test-Path $enConvertersDir) {
     }
 }
 
+# Pages marked noindex (retired redirect stubs, checkout pages) must not be listed.
+function Test-Noindex {
+    param([string]$File)
+    return [bool](Select-String -LiteralPath $File -Pattern '<meta name="robots" content="noindex' -SimpleMatch -Quiet)
+}
+
 $enConvertDir = Join-Path $RootPath 'en/convert'
 if (Test-Path $enConvertDir) {
     Get-ChildItem -Path $enConvertDir -Directory | ForEach-Object {
-        if (Test-Path (Join-Path $_.FullName 'index.html')) {
+        $page = Join-Path $_.FullName 'index.html'
+        if ((Test-Path $page) -and -not (Test-Noindex -File $page)) {
             [void]$urls.Add("/en/convert/$($_.Name)/")
         }
+    }
+}
+
+# Legal pages (English only).
+foreach ($legal in @('privacy', 'terms', 'refund')) {
+    $page = Join-Path $RootPath "$legal/index.html"
+    if ((Test-Path $page) -and -not (Test-Noindex -File $page)) {
+        [void]$urls.Add("/$legal/")
     }
 }
 
 $blogEntries = New-Object System.Collections.Generic.List[object]
 $blogDir = Join-Path $RootPath 'blog'
 if (Test-Path $blogDir) {
-    Get-ChildItem -Path $blogDir -Recurse -File -Filter 'index.html' | ForEach-Object {
+    Get-ChildItem -Path $blogDir -Recurse -File -Filter 'index.html' | Where-Object { -not (Test-Noindex -File $_.FullName) } | ForEach-Object {
         $relative = $_.FullName.Substring($RootPath.Length).TrimStart('\')
         $entry = Get-BlogEntryFromRelativePath -RelativePath $relative
         if ($null -ne $entry) {

@@ -9,6 +9,12 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+# DEPRECATED (2026-12 site audit): superseded by scripts/generate_converter_pages_v3.js and
+# scripts/generate_localized_landing_pages.js. The data behind this script promises features the
+# app does not have (EXIF options, output folders, quality slider, EPUB, video-to-GIF, PNG-to-ICO,
+# fake 4.8/42 rating, EUR 6.49). Re-running it would overwrite the fact-checked pages.
+if (-not $env:ALLOW_LEGACY_GENERATOR) { throw "Deprecated generator - use scripts/generate_converter_pages_v3.js (set ALLOW_LEGACY_GENERATOR=1 to override)." }
+
 $StoreUrl = "https://apps.microsoft.com/store/detail/9P94416WP5C8?cid=DevShareMCLPCS"
 
 function Write-Utf8([string]$Path, [string]$Content) {

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://fileconverter.store/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -25,7 +25,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/ar/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -48,7 +48,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/"/>
@@ -65,7 +65,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/ar/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/"/>
@@ -82,7 +82,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/de/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/"/>
@@ -99,7 +99,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/de/guides/complete-file-conversion-guide-2025/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/complete-file-conversion-guide-2025/"/>
@@ -115,7 +115,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/de/guides/pdf-conversion-complete-guide/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/pdf-conversion-complete-guide/"/>
@@ -130,7 +130,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/en/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/"/>
@@ -147,7 +147,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/en/guides/complete-file-conversion-guide-2025/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/complete-file-conversion-guide-2025/"/>
@@ -163,7 +163,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/en/guides/pdf-conversion-complete-guide/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/pdf-conversion-complete-guide/"/>
@@ -178,7 +178,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/en/how-to/batch-convert-files/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/how-to/batch-convert-files/"/>
@@ -186,17 +186,8 @@
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/blog/en/how-to/batch-convert-files/"/>
     </url>
     <url>
-        <loc>https://fileconverter.store/blog/en/how-to/convert-docx-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.72</priority>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/how-to/convert-docx-to-pdf/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/blog/en/how-to/convert-docx-to-pdf/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/blog/en/how-to/convert-docx-to-pdf/"/>
-    </url>
-    <url>
         <loc>https://fileconverter.store/blog/en/how-to/convert-heic-to-jpg-windows-11/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/how-to/convert-heic-to-jpg-windows-11/"/>
@@ -205,7 +196,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/en/how-to/convert-webp-to-jpg-windows/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/how-to/convert-webp-to-jpg-windows/"/>
@@ -214,7 +205,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/es/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/"/>
@@ -231,7 +222,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/es/guides/complete-file-conversion-guide-2025/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/complete-file-conversion-guide-2025/"/>
@@ -247,7 +238,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/es/guides/pdf-conversion-complete-guide/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/pdf-conversion-complete-guide/"/>
@@ -262,7 +253,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/fr/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/"/>
@@ -279,7 +270,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/fr/guides/complete-file-conversion-guide-2025/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/complete-file-conversion-guide-2025/"/>
@@ -295,7 +286,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/fr/guides/pdf-conversion-complete-guide/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/pdf-conversion-complete-guide/"/>
@@ -310,7 +301,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/guides/complete-file-conversion-guide-2025/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/complete-file-conversion-guide-2025/"/>
@@ -326,7 +317,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/guides/image-conversion-guide/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/image-conversion-guide/"/>
@@ -334,7 +325,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/guides/pdf-conversion-complete-guide/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/pdf-conversion-complete-guide/"/>
@@ -349,7 +340,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/guides/video-audio-conversion-guide/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/video-audio-conversion-guide/"/>
@@ -357,7 +348,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/how-to/batch-convert-files/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/how-to/batch-convert-files/"/>
@@ -366,16 +357,15 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/how-to/convert-docx-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/how-to/convert-docx-to-pdf/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/blog/en/how-to/convert-docx-to-pdf/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/blog/en/how-to/convert-docx-to-pdf/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/blog/how-to/convert-docx-to-pdf/"/>
     </url>
     <url>
         <loc>https://fileconverter.store/blog/how-to/convert-heic-to-jpg-windows-11/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/how-to/convert-heic-to-jpg-windows-11/"/>
@@ -384,7 +374,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/how-to/convert-pdf-to-word/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/how-to/convert-pdf-to-word/"/>
@@ -392,7 +382,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/how-to/convert-webp-to-jpg-windows/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/how-to/convert-webp-to-jpg-windows/"/>
@@ -401,7 +391,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/it/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/"/>
@@ -418,7 +408,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/it/guides/complete-file-conversion-guide-2025/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/complete-file-conversion-guide-2025/"/>
@@ -434,7 +424,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/it/guides/pdf-conversion-complete-guide/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/pdf-conversion-complete-guide/"/>
@@ -449,7 +439,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/pl/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/"/>
@@ -466,7 +456,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/pl/guides/complete-file-conversion-guide-2025/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/complete-file-conversion-guide-2025/"/>
@@ -482,7 +472,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/uk/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/"/>
@@ -499,7 +489,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/uk/guides/complete-file-conversion-guide-2025/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/complete-file-conversion-guide-2025/"/>
@@ -515,7 +505,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/uk/guides/pdf-conversion-complete-guide/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/pdf-conversion-complete-guide/"/>
@@ -530,7 +520,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/zh/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/"/>
@@ -547,7 +537,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/zh/guides/complete-file-conversion-guide-2025/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/complete-file-conversion-guide-2025/"/>
@@ -563,7 +553,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/blog/zh/guides/pdf-conversion-complete-guide/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.72</priority>
         <xhtml:link rel="alternate" hreflang="ru" href="https://fileconverter.store/blog/guides/pdf-conversion-complete-guide/"/>
@@ -578,7 +568,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/de/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -601,7 +591,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -624,7 +614,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/aac-to-mp3/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/aac-to-mp3/"/>
@@ -632,7 +622,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/avif-to-jpg/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/avif-to-jpg/"/>
@@ -640,23 +630,55 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/avif-to-png/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/avif-to-png/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/avif-to-png/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/avi-to-mp4/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/avi-to-mp4/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/avi-to-mp4/"/>
+    </url>
+    <url>
+        <loc>https://fileconverter.store/en/convert/bmp-to-jpg/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/bmp-to-jpg/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/bmp-to-jpg/"/>
+    </url>
+    <url>
+        <loc>https://fileconverter.store/en/convert/compress-jpg/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/compress-jpg/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/compress-jpg/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/csv-to-json/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/csv-to-json/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/csv-to-json/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/csv-to-xlsx/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/csv-to-xlsx/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/csv-to-xlsx/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/docx-to-html/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/docx-to-html/"/>
@@ -664,7 +686,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/docx-to-markdown/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/docx-to-markdown/"/>
@@ -672,31 +694,47 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/docx-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/docx-to-pdf/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/docx-to-pdf/"/>
     </url>
     <url>
-        <loc>https://fileconverter.store/en/convert/epub-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.78</priority>
-        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/epub-to-pdf/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/epub-to-pdf/"/>
-    </url>
-    <url>
         <loc>https://fileconverter.store/en/convert/flac-to-mp3/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/flac-to-mp3/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/flac-to-mp3/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/flv-to-mp4/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/flv-to-mp4/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/flv-to-mp4/"/>
+    </url>
+    <url>
+        <loc>https://fileconverter.store/en/convert/gif-to-jpg/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/gif-to-jpg/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/gif-to-jpg/"/>
+    </url>
+    <url>
+        <loc>https://fileconverter.store/en/convert/gif-to-mp4/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/gif-to-mp4/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/gif-to-mp4/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/heic-to-jpg/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/heic-to-jpg/"/>
@@ -704,7 +742,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/heic-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/heic-to-pdf/"/>
@@ -712,7 +750,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/heic-to-png/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/heic-to-png/"/>
@@ -720,7 +758,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/html-to-markdown/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/html-to-markdown/"/>
@@ -728,7 +766,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/html-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/html-to-pdf/"/>
@@ -736,7 +774,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/ico-to-png/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/ico-to-png/"/>
@@ -744,7 +782,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/image-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/image-to-pdf/"/>
@@ -752,15 +790,23 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/jfif-to-jpg/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/jfif-to-jpg/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/jfif-to-jpg/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/jpg-to-ico/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/jpg-to-ico/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/jpg-to-ico/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/jpg-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/jpg-to-pdf/"/>
@@ -768,7 +814,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/jpg-to-png/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/jpg-to-png/"/>
@@ -776,7 +822,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/jpg-to-webp/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/jpg-to-webp/"/>
@@ -784,7 +830,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/json-to-xlsx/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/json-to-xlsx/"/>
@@ -792,31 +838,55 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/m4a-to-mp3/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/m4a-to-mp3/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/m4a-to-mp3/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/m4a-to-wav/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/m4a-to-wav/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/m4a-to-wav/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/markdown-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/markdown-to-pdf/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/markdown-to-pdf/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/mkv-to-mp3/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/mkv-to-mp3/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/mkv-to-mp3/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/mkv-to-mp4/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/mkv-to-mp4/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/mkv-to-mp4/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/mov-to-mp3/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/mov-to-mp3/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/mov-to-mp3/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/mov-to-mp4/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/mov-to-mp4/"/>
@@ -824,7 +894,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/mp3-to-wav/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/mp3-to-wav/"/>
@@ -832,7 +902,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/mp4-to-gif/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/mp4-to-gif/"/>
@@ -840,39 +910,55 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/mp4-to-mp3/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/mp4-to-mp3/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/mp4-to-mp3/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/mp4-to-wav/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/mp4-to-wav/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/mp4-to-wav/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/mp4-to-webm/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/mp4-to-webm/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/mp4-to-webm/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/mpg-to-mp4/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/mpg-to-mp4/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/mpg-to-mp4/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/ogg-to-mp3/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/ogg-to-mp3/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/ogg-to-mp3/"/>
     </url>
     <url>
-        <loc>https://fileconverter.store/en/convert/pdf-to-epub/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <loc>https://fileconverter.store/en/convert/opus-to-mp3/</loc>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
-        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/pdf-to-epub/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/pdf-to-epub/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/opus-to-mp3/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/opus-to-mp3/"/>
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/pdf-to-excel/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/pdf-to-excel/"/>
@@ -880,7 +966,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/pdf-to-jpg/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/pdf-to-jpg/"/>
@@ -888,7 +974,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/pdf-to-png/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/pdf-to-png/"/>
@@ -896,15 +982,23 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/pdf-to-pptx/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/pdf-to-pptx/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/pdf-to-pptx/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/pdf-to-txt/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/pdf-to-txt/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/pdf-to-txt/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/pdf-to-word/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/pdf-to-word/"/>
@@ -912,7 +1006,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/png-to-ico/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/png-to-ico/"/>
@@ -920,7 +1014,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/png-to-jpg/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/png-to-jpg/"/>
@@ -928,7 +1022,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/png-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/png-to-pdf/"/>
@@ -936,7 +1030,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/png-to-webp/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/png-to-webp/"/>
@@ -944,39 +1038,55 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/pptx-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/pptx-to-pdf/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/pptx-to-pdf/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/resize-image/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/resize-image/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/resize-image/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/rtf-to-txt/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/rtf-to-txt/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/rtf-to-txt/"/>
     </url>
     <url>
-        <loc>https://fileconverter.store/en/convert/svg-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <loc>https://fileconverter.store/en/convert/svg-to-jpg/</loc>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
-        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/svg-to-pdf/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/svg-to-pdf/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/svg-to-jpg/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/svg-to-jpg/"/>
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/svg-to-png/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/svg-to-png/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/svg-to-png/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/tiff-to-jpg/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/tiff-to-jpg/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/tiff-to-jpg/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/tiff-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/tiff-to-pdf/"/>
@@ -984,23 +1094,55 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/txt-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/txt-to-pdf/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/txt-to-pdf/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/video-to-gif/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/video-to-gif/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/video-to-gif/"/>
+    </url>
+    <url>
+        <loc>https://fileconverter.store/en/convert/video-to-mp3/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/video-to-mp3/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/video-to-mp3/"/>
+    </url>
+    <url>
+        <loc>https://fileconverter.store/en/convert/vob-to-mp4/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/vob-to-mp4/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/vob-to-mp4/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/wav-to-mp3/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/wav-to-mp3/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/wav-to-mp3/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/webm-to-mp3/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/webm-to-mp3/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/webm-to-mp3/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/webm-to-mp4/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/webm-to-mp4/"/>
@@ -1008,7 +1150,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/webp-to-jpg/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/webp-to-jpg/"/>
@@ -1016,15 +1158,31 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/webp-to-png/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/webp-to-png/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/webp-to-png/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/en/convert/wma-to-mp3/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/wma-to-mp3/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/wma-to-mp3/"/>
+    </url>
+    <url>
+        <loc>https://fileconverter.store/en/convert/wmv-to-mp4/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.78</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/wmv-to-mp4/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/en/convert/wmv-to-mp4/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/en/convert/word-to-pdf/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/word-to-pdf/"/>
@@ -1032,7 +1190,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/convert/xlsx-to-csv/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.78</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/convert/xlsx-to-csv/"/>
@@ -1040,7 +1198,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/converters/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.95</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/converters/"/>
@@ -1048,7 +1206,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/converters/audio-converter/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.84</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/converters/audio-converter/"/>
@@ -1056,7 +1214,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/converters/data-converter/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.84</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/converters/data-converter/"/>
@@ -1064,7 +1222,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/converters/document-converter/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.84</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/converters/document-converter/"/>
@@ -1072,7 +1230,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/converters/image-converter/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.84</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/converters/image-converter/"/>
@@ -1080,7 +1238,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/converters/pdf-converter/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.84</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/converters/pdf-converter/"/>
@@ -1088,7 +1246,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/en/converters/video-converter/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.84</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/converters/video-converter/"/>
@@ -1096,7 +1254,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/es/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1119,7 +1277,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/fr/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1142,7 +1300,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/hi/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1165,7 +1323,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/it/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1188,7 +1346,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/ja/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1211,7 +1369,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/ko/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1234,7 +1392,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/nl/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1257,7 +1415,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/pl/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1277,10 +1435,18 @@
         <xhtml:link rel="alternate" hreflang="ar" href="https://fileconverter.store/ar/"/>
         <xhtml:link rel="alternate" hreflang="hi" href="https://fileconverter.store/hi/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/"/>
+    </url>
+    <url>
+        <loc>https://fileconverter.store/privacy/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/privacy/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/privacy/"/>
     </url>
     <url>
         <loc>https://fileconverter.store/pt/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1300,10 +1466,18 @@
         <xhtml:link rel="alternate" hreflang="ar" href="https://fileconverter.store/ar/"/>
         <xhtml:link rel="alternate" hreflang="hi" href="https://fileconverter.store/hi/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/"/>
+    </url>
+    <url>
+        <loc>https://fileconverter.store/refund/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/refund/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/refund/"/>
     </url>
     <url>
         <loc>https://fileconverter.store/ru/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1325,8 +1499,16 @@
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/"/>
     </url>
     <url>
+        <loc>https://fileconverter.store/terms/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/terms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fileconverter.store/terms/"/>
+    </url>
+    <url>
         <loc>https://fileconverter.store/tr/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1349,7 +1531,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/uk/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>
@@ -1372,7 +1554,7 @@
     </url>
     <url>
         <loc>https://fileconverter.store/zh/</loc>
-        <lastmod>2026-04-28</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://fileconverter.store/en/"/>

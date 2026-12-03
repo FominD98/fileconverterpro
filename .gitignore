@@ -28,3 +28,9 @@ build/
 # SEO working notes (not for prod)
 seo/
 notpush/
+
+# Private: never publish (revenue data, ad-account secrets)
+docs/Earnings-Default.csv
+docs/google-ads/
+*.env
+.env

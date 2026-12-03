@@ -583,10 +583,10 @@ function applyTranslations(lang, updateURLFlag = true) {
     });
 
     // Update meta tags
-    updateMetaTags(fullLang, translation);
-
-    // Update canonical URL
-    updateCanonicalURL(langCode);
+    // Title, description, canonical and hreflang are pre-rendered per language by
+    // scripts/generate_localized_landing_pages.js. Rewriting them here changed the root page's
+    // canonical to /en/ and replaced its SEO title in the rendered DOM, so we no longer touch them.
+    document.documentElement.lang = langCode;
 
     // Update language button
     const langCodes = {

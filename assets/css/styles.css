@@ -1976,3 +1976,111 @@ h1, h2, h3, h4, h5, h6 {
         display: none;
     }
 }
+
+/* ============================================
+   Footer navigation + Popular conversions (2026-12)
+   ============================================ */
+.footer__nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.footer__col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.footer__heading {
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.35rem;
+}
+
+.footer__col a {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.925rem;
+    transition: var(--transition-base);
+}
+
+.footer__col a:hover {
+    color: white;
+}
+
+.popular {
+    padding: var(--spacing-2xl) 0;
+}
+
+.popular__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 0.75rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.popular__item {
+    display: block;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 0.75rem;
+    background: white;
+    color: var(--text-primary);
+    font-weight: 600;
+    text-align: center;
+    transition: var(--transition-base);
+}
+
+.popular__item:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.popular__more {
+    text-align: center;
+    margin-top: var(--spacing-lg);
+}
+
+.popular__more a {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.hero__note {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    margin-top: 0.35rem;
+}
+
+.format-more {
+    text-align: center;
+    margin-top: var(--spacing-md);
+}
+
+.format-more a {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.pricing-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-xl);
+    max-width: 960px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+.pricing-cards .pricing-card {
+    max-width: none;
+    margin: 0;
+}
+
+.amount--text {
+    font-size: 2.5rem;
+}

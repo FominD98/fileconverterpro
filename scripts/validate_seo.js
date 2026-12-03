@@ -19,6 +19,13 @@ const STRICT_PATHS = [
   /^blog\/en\/(guides|how-to)\/[^/]+\/index\.html$/,
 ];
 
+const STALE_FACTS = [
+  ["aggregateRating (the Store listing has no ratings)", /aggregateRating/i],
+  ["euro price 6.49 (Store prices differ per market)", /€\s?6[.,]49|6[.,]49\s?€/],
+  ["old format count (32 / 32+ / 44+ — the site says 40+)", /\b(32|44)\+|\b32 (file )?[Ff]ormats\b|\b199 conversions/],
+  ["code name FileForge", /FileForge/],
+];
+
 function toPosix(value) {
   return value.split(path.sep).join("/");
 }
@@ -26,7 +33,8 @@ function toPosix(value) {
 function listFilesRecursive(dir) {
   const out = [];
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if ([".git", ".idea", ".claude", "node_modules", "seo", "notpush"].includes(entry.name)) continue;
+    // docs/ holds private working files (ads, earnings) and is never scanned.
+    if ([".git", ".idea", ".claude", "node_modules", "seo", "notpush", "docs", "scripts"].includes(entry.name)) continue;
     const fullPath = path.join(dir, entry.name);
     if (entry.isDirectory()) out.push(...listFilesRecursive(fullPath));
     else out.push(fullPath);
@@ -189,6 +197,15 @@ function main() {
     const h1Count = countH1(html);
     const schemaBlocks = parseSchemaBlocks(html);
     const bodyWords = approxBodyWords(html);
+
+    // Facts that must not come back (2026-12 audit): fake rating schema, the wrong euro price,
+    // the old format counts and the app's code name.
+    for (const [label, re] of STALE_FACTS) {
+      if (re.test(html)) issues.push(`STALE_FACT: ${rel} -> ${label}`);
+    }
+
+    // noindex pages (retired redirect stubs, checkout pages) are not search landing pages.
+    if (/<meta\s+name="robots"\s+content="noindex/i.test(html)) continue;
 
     // Title checks
     if (!title) {

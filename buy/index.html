@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upgrade to Pro | File Converter Pro</title>
+    <meta name="description" content="Buy the one-time Pro unlock for File Converter Pro. Payment processed by Paddle.com, our Merchant of Record.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://fileconverter.store/buy/">
+    <link rel="icon" type="image/png" href="/assets/images/icon.png">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <style>
+        body { background: var(--bg-secondary); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+        .buy-card { background: #fff; border-radius: 1rem; box-shadow: 0 8px 32px rgba(31, 38, 135, 0.12); max-width: 480px; width: calc(100% - 2rem); margin: 1.5rem 1rem; padding: 2rem; text-align: center; }
+        .buy-card h1 { font-size: 1.5rem; margin: 0.75rem 0 0.5rem; }
+        .buy-card p { color: var(--text-secondary); margin: 0.5rem 0; }
+        .buy-card ul { list-style: none; padding: 0; margin: 1rem auto; text-align: left; max-width: 340px; }
+        .buy-card li { padding: 0.3rem 0 0.3rem 1.4rem; position: relative; color: var(--text-primary); }
+        .buy-card li::before { content: "✓"; position: absolute; left: 0; color: #16a34a; font-weight: 700; }
+        .buy-card .btn { margin-top: 1rem; }
+        .buy-note { font-size: 0.85rem; margin-top: 1.25rem !important; }
+        .buy-legal { font-size: 0.8rem; margin-top: 0.75rem !important; }
+        .buy-legal a, .buy-card a { color: var(--primary-color); }
+        .is-error { color: #c5221f !important; }
+        .is-success { color: #15803d !important; }
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body>
+    <main class="buy-card">
+        <img src="/assets/images/icon.png" alt="File Converter Pro" width="56" height="56">
+
+        <!-- Checkout can be opened: shown while loading and after the Paddle window is closed. -->
+        <section id="state-checkout">
+            <h1>Upgrade to File Converter Pro</h1>
+            <p id="status-text">Preparing the secure payment window…</p>
+            <ul>
+                <li>Unlimited batch conversion</li>
+                <li>Unlimited video &amp; audio conversion</li>
+                <li>Unlimited PDF to Word, Excel and PowerPoint</li>
+                <li>One-time purchase — no subscription</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--large" id="pay-now">Pay now</button>
+        </section>
+
+        <!-- Paddle.js failed to load (blocked, offline, CDN problem). -->
+        <section id="state-load-failed" class="hidden">
+            <h1 class="is-error">The payment window could not be loaded</h1>
+            <p>Check your internet connection or pause ad/script blockers for this page, then try again.</p>
+            <button type="button" class="btn btn--primary" id="retry-load">Try again</button>
+        </section>
+
+        <!-- Opened without a valid ?install= (and not a Paddle recovery link). -->
+        <section id="state-no-install" class="hidden">
+            <h1>Open this page from the app</h1>
+            <p>Open this page from the File Converter Pro app (⋯ menu → Upgrade to Pro) so your purchase is linked to your PC.</p>
+            <p>Don't have the app yet? <a href="https://apps.microsoft.com/store/detail/9P94416WP5C8?cid=DevShareMCLPCS" target="_blank" rel="noopener">Get File Converter Pro from the Microsoft Store</a>.</p>
+        </section>
+
+        <!-- Tokens / price ids not configured yet. -->
+        <section id="state-unavailable" class="hidden">
+            <h1 class="is-error">Payments are not available yet</h1>
+            <p>Please try again later or contact <a href="mailto:support@fileconverter.store">support@fileconverter.store</a>.</p>
+        </section>
+
+        <section id="state-success" class="hidden">
+            <h1 class="is-success">Payment complete</h1>
+            <p>Go back to File Converter Pro — Pro unlocks automatically within a few seconds.</p>
+        </section>
+
+        <p class="buy-note">Payment processed by <a href="https://www.paddle.com" target="_blank" rel="noopener">Paddle.com</a>, our Merchant of Record. Prices include applicable taxes.</p>
+        <p class="buy-legal"><a href="/terms/">Terms of use</a> · <a href="/refund/">Refund policy</a> · <a href="/privacy/">Privacy policy</a></p>
+    </main>
+
+    <script>
+        // ===================== CONFIGURATION (fill in before going live) =====================
+        // Client-side tokens: Paddle dashboard → Developer tools → Authentication → Client-side tokens.
+        // Price ids: Paddle dashboard → Catalog → "File Converter Pro — Pro (lifetime)" → price (pri_...).
+        // Leave empty until they exist: the page then shows "Payments are not available yet".
+        var PADDLE_CLIENT_TOKEN_PRODUCTION = "";
+        var PADDLE_CLIENT_TOKEN_SANDBOX = "";
+        var PRO_PRICE_ID_PRODUCTION = "";
+        var PRO_PRICE_ID_SANDBOX = "";
+        // ======================================================================================
+
+        var PADDLE_JS = "https://cdn.paddle.com/paddle/v2/paddle.js";
+        var SUCCESS_URL = "https://fileconverter.store/buy/success/";
+        var CHECKOUT_LOAD_TIMEOUT_MS = 20000;
+
+        (function () {
+            var params = new URLSearchParams(window.location.search);
+            var sandbox = params.get("sandbox") === "1";
+            var installId = (params.get("install") || "").trim().toLowerCase();
+            var hasInstall = /^[0-9a-f]{32}$/.test(installId);
+            var emailParam = (params.get("email") || "").trim();
+            var email = /^[^\s@]{1,64}@[^\s@]{1,255}\.[^\s@]{2,}$/.test(emailParam) ? emailParam : "";
+            var discount = params.get("discount") || "";
+            var recoveryTxn = params.get("_ptxn") || "";
+            var isRecovery = /^txn_[a-z0-9]+$/i.test(recoveryTxn);
+
+            var token = sandbox ? PADDLE_CLIENT_TOKEN_SANDBOX : PADDLE_CLIENT_TOKEN_PRODUCTION;
+            var priceId = sandbox ? PRO_PRICE_ID_SANDBOX : PRO_PRICE_ID_PRODUCTION;
+            var successUrl = SUCCESS_URL + (sandbox ? "?sandbox=1" : "");
+            var initialized = false;
+            var completed = false;
+            var loadTimer = null;
+
+            function show(id) {
+                ["state-checkout", "state-load-failed", "state-no-install", "state-unavailable", "state-success"].forEach(function (s) {
+                    document.getElementById(s).classList.toggle("hidden", s !== id);
+                });
+            }
+
+            function setStatus(text) {
+                document.getElementById("status-text").textContent = text;
+            }
+
+            // Paddle e-mails about abandoned checkouts link here with ?_ptxn=txn_… and no install id.
+            // The original transaction already carries custom_data.install_id, so it may be reopened.
+            if (!isRecovery && !hasInstall) {
+                show("state-no-install");
+                return;
+            }
+            if (!token || (!isRecovery && !/^pri_[a-z0-9]+$/i.test(priceId))) {
+                show("state-unavailable");
+                return;
+            }
+
+            function watchCheckoutLoad() {
+                clearTimeout(loadTimer);
+                loadTimer = setTimeout(function () {
+                    setStatus("The payment window did not open. Press “Pay now” to try again.");
+                }, CHECKOUT_LOAD_TIMEOUT_MS);
+            }
+
+            function openCheckout() {
+                if (!initialized || completed) return;
+                show("state-checkout");
+                setStatus("Opening the secure payment window…");
+                watchCheckoutLoad();
+                var settings = { displayMode: "overlay", theme: "light", successUrl: successUrl };
+                if (isRecovery) {
+                    Paddle.Checkout.open({ transactionId: recoveryTxn, settings: settings });
+                    return;
+                }
+                var options = {
+                    items: [{ priceId: priceId, quantity: 1 }],
+                    customData: { install_id: installId },
+                    settings: settings
+                };
+                if (email) options.customer = { email: email };
+                if (/^[A-Za-z0-9]{3,32}$/.test(discount)) options.discountCode = discount;
+                Paddle.Checkout.open(options);
+            }
+
+            function initPaddle() {
+                if (sandbox) Paddle.Environment.set("sandbox");
+                Paddle.Initialize({
+                    token: token,
+                    eventCallback: function (event) {
+                        if (!event || !event.name) return;
+                        if (event.name === "checkout.loaded" || event.name === "checkout.error") clearTimeout(loadTimer);
+                        if (event.name === "checkout.completed") {
+                            completed = true;
+                            show("state-success");
+                        } else if (event.name === "checkout.closed" && !completed) {
+                            show("state-checkout");
+                            setStatus("The payment window was closed. You can reopen it with the button below.");
+                        }
+                    }
+                });
+                initialized = true;
+                // A recovery link (?_ptxn=) is opened by Paddle.Initialize itself; opening it again
+                // here would replace the recovery discount, so only the button reopens it.
+                if (isRecovery) {
+                    setStatus("Your saved checkout is opening. If it doesn't, press “Pay now”.");
+                } else {
+                    openCheckout();
+                }
+            }
+
+            // Load Paddle.js ourselves so a blocked or failed download shows a retry button
+            // instead of a page that waits forever.
+            function loadPaddle() {
+                show("state-checkout");
+                setStatus("Preparing the secure payment window…");
+                if (typeof Paddle !== "undefined") { initPaddle(); return; }
+                var script = document.createElement("script");
+                script.src = PADDLE_JS;
+                script.async = true;
+                script.onload = function () {
+                    if (typeof Paddle === "undefined") { show("state-load-failed"); return; }
+                    initPaddle();
+                };
+                script.onerror = function () {
+                    script.remove();
+                    show("state-load-failed");
+                };
+                document.head.appendChild(script);
+            }
+
+            document.getElementById("pay-now").addEventListener("click", function () {
+                if (initialized) openCheckout(); else loadPaddle();
+            });
+            document.getElementById("retry-load").addEventListener("click", loadPaddle);
+            loadPaddle();
+        })();
+    </script>
+</body>
+</html>

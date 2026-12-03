@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment complete | File Converter Pro</title>
+    <meta name="description" content="Your File Converter Pro purchase is complete. Go back to the app — Pro unlocks automatically within a few seconds.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://fileconverter.store/buy/success/">
+    <link rel="icon" type="image/png" href="/assets/images/icon.png">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <style>
+        body { background: var(--bg-secondary); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+        .buy-card { background: #fff; border-radius: 1rem; box-shadow: 0 8px 32px rgba(31, 38, 135, 0.12); max-width: 480px; width: calc(100% - 2rem); margin: 1.5rem 1rem; padding: 2rem; text-align: center; }
+        .buy-card h1 { font-size: 1.5rem; margin: 0.75rem 0 0.5rem; color: #15803d; }
+        .buy-card p { color: var(--text-secondary); margin: 0.6rem 0; }
+        .buy-card a { color: var(--primary-color); }
+        .buy-legal { font-size: 0.8rem; margin-top: 1.25rem !important; }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+    <main class="buy-card">
+        <img src="/assets/images/icon.png" alt="File Converter Pro" width="56" height="56">
+        <h1>Payment complete</h1>
+        <p>Go back to File Converter Pro — Pro unlocks automatically within a few seconds.</p>
+        <p>If it doesn't: open the <strong>⋯ menu → Restore purchase</strong> in the app and use the email address from your receipt.</p>
+        <p>Questions? <a href="mailto:support@fileconverter.store">support@fileconverter.store</a></p>
+        <p class="hidden" id="sandbox-note"><em>Sandbox test purchase — no real payment was made.</em></p>
+        <p class="buy-legal">Payment processed by <a href="https://www.paddle.com" target="_blank" rel="noopener">Paddle.com</a>, our Merchant of Record. · <a href="/terms/">Terms of use</a> · <a href="/refund/">Refund policy</a> · <a href="/privacy/">Privacy policy</a></p>
+    </main>
+    <script>
+        if (new URLSearchParams(location.search).get("sandbox") === "1") {
+            document.getElementById("sandbox-note").classList.remove("hidden");
+        }
+    </script>
+</body>
+</html>
